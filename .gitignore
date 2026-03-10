@@ -1,0 +1,4 @@
+.env
+.env.*
+duplicates/
+duplicate_report.md
